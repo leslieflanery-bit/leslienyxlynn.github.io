@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leslienyxlynn.com/sitemap.xml
